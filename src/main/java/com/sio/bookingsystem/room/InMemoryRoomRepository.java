@@ -12,11 +12,9 @@ import java.util.concurrent.atomic.AtomicLong;
 @Repository
 public class InMemoryRoomRepository implements RoomRepository {
     private final Map<Long, Room> rooms = new ConcurrentHashMap<>();
-    private final AtomicLong nextId = new AtomicLong(2);
+    private final AtomicLong nextId = new AtomicLong();
 
     public InMemoryRoomRepository() {
-        rooms.put(1L, new Room(1L, "B722", 4));
-        rooms.put(2L, new Room(2L, "B723", 10));
     }
 
     @Override
