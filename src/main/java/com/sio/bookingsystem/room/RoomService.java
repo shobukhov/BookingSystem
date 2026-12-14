@@ -8,7 +8,6 @@ import java.util.List;
 @Service
 public class RoomService {
     private final RoomRepository repository;
-
     public RoomService(RoomRepository repository) {
         this.repository = repository;
     }
@@ -18,7 +17,8 @@ public class RoomService {
     }
 
     public Room findById(long id) {
-        return repository.findById(id).orElseThrow( () -> new RoomNotFoundException(id));
+        return repository.findById(id)
+                .orElseThrow( () -> new RoomNotFoundException(id));
     }
 
     public Room create(String name, int capacity) {

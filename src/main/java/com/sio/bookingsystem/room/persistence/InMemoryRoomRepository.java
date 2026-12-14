@@ -1,5 +1,7 @@
-package com.sio.bookingsystem.room;
+package com.sio.bookingsystem.room.persistence;
 
+import com.sio.bookingsystem.room.Room;
+import com.sio.bookingsystem.room.RoomRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.Comparator;

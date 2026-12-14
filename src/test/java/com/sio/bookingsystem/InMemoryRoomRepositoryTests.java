@@ -1,6 +1,6 @@
 package com.sio.bookingsystem;
 
-import com.sio.bookingsystem.room.InMemoryRoomRepository;
+import com.sio.bookingsystem.room.persistence.InMemoryRoomRepository;
 import com.sio.bookingsystem.room.Room;
 import com.sio.bookingsystem.room.RoomRepository;
 import org.junit.jupiter.api.BeforeEach;
