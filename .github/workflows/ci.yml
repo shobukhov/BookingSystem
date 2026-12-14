@@ -1,4 +1,4 @@
-gname: Java CI
+name: Java CI
 
 on:
   push:
